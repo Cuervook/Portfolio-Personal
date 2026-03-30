@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thiago Cuervo | Portfolio Técnico</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <nav class="nav">
+        <div class="container">
+            <div class="logo">PORTFOLIO<span>.</span></div>
+            <div class="links">
+                <a href="#sobre-mi">Perfil</a>
+                <a href="#proyectos">Proyectos</a>
+                <a href="#contacto">Contacto</a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="container">
+            <p class="tag">ESTUDIANTE TÉCNICO EN PROGRAMACIÓN</p>
+            <h1>Thiago Cuervo: <span>Sistemas & Software.</span></h1>
+            <p class="desc">Especializado en el diseño de aplicaciones, gestión de bases de datos y optimización de hardware. Séptimo año en EEST N°5 de Berazategui.</p>
+            
+            <div class="hero-btns">
+                <a href="CV.pdf" class="btn-main" download>Descargar CV</a>
+                <div class="social-links">
+                    <a href="https://github.com/Cuervook" target="_blank">GitHub</a>
+                    <a href="https://www.linkedin.com/in/thiago-tomas-demetrio-cuervo-66b4723a8/" target="_blank">LinkedIn</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section id="sobre-mi" class="section">
+        <div class="container">
+            <h2 class="title">Sobre mi perfil</h2>
+            <div class="grid-about">
+                <div class="text">
+                    <p>Como futuro técnico en informática de la <strong>EEST N°5</strong>, mi formación combina el desarrollo de aplicaciones robustas con el mantenimiento crítico de infraestructura.</p>
+                </div>
+                <div class="skills">
+                    <div class="skill-tag">PHP & MySQL</div>
+                    <div class="skill-tag">JavaScript</div>
+                    <div class="skill-tag">HTML5 & CSS3</div>
+                    <div class="skill-tag">Hardware & BIOS</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="proyectos" class="section grey">
+        <div class="container">
+            <h2 class="title">Proyectos destacados</h2>
+            <div class="projects-grid">
+                <div class="card">
+                    <div class="card-head">
+                        <span class="category">Sistemas</span>
+                        <h3>Forrajería Mis Viejos</h3>
+                    </div>
+                    <p>Desarrollo integral de un sistema de gestión comercial para el control de stock y facturación local.</p>
+                    <div class="tech-stack">PHP / MySQL</div>
+                </div>
+
+                <div class="card">
+                    <div class="card-head">
+                        <span class="category">Documentación</span>
+                        <h3>NovaTravel</h3>
+                    </div>
+                    <p>Diseño estructural y manuales técnicos para un sistema de gestión de agencias de turismo.</p>
+                    <div class="tech-stack">Análisis de Sistemas</div>
+                </div>
+
+                <div class="card">
+                    <div class="card-head">
+                        <span class="category">Hardware</span>
+                        <h3>Soporte Técnico</h3>
+                    </div>
+                    <p>Optimización de rendimiento en estaciones de trabajo y configuración avanzada de componentes.</p>
+                    <div class="tech-stack">Hardware / Mantenimiento</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contacto" class="footer">
+        <div class="container">
+            <h2>Hablemos de trabajo.</h2>
+            <div class="footer-links">
+                <a href="mailto:thiagotomascuervo108@gmail.com">Gmail - thiagotomascuervo108@gmail.com</a>
+                <a href="https://instagram.com/Cuervoo.k_" target="_blank">Instagram - @Cuervoo.k_</a>
+                <a href="https://wa.me/5491138349837">Whatsapp - +54 9 11 3834-9837</a>
+            </div>
+            <p class="copy">© Thiago Cuervo — Berazategui, Buenos Aires.</p>
+        </div>
+    </footer>
+
+    <button id="toTop" class="back-top">↑</button>
+
+    <script>
+        const btn = document.getElementById("toTop");
+        window.onscroll = () => {
+            btn.style.opacity = window.scrollY > 500 ? "1" : "0";
+            btn.style.pointerEvents = window.scrollY > 500 ? "all" : "none";
+        };
+        btn.onclick = () => window.scrollTo({top: 0, behavior: 'smooth'});
+    </script>
+
+</body>
+</html>
